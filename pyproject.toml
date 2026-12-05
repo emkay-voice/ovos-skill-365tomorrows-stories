@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-skill-365tomorrows-stories"
-version = "0.2.0a1"
+version = "0.2.0"
 description = "Reads daily CC-licensed flash sci-fi from 365tomorrows.com aloud. Provider for ovos-common-reading-pipeline-plugin - no standalone voice interface."
 readme = "README.md"
 license = {text = "Apache-2.0"}
