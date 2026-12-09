@@ -1,4 +1,4 @@
-# <img src='book-512.png' card_color='#4F6D8F' width='50' height='50' style='vertical-align:bottom'/> 365tomorrows Stories (provider)
+# <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-365tomorrows-stories/main/book-512.png' card_color='#4F6D8F' width='50' height='50' style='vertical-align:bottom'/> 365tomorrows Stories (provider)
 
 A *provider* skill for [ovos-common-reading-pipeline-plugin](https://github.com/andlo/ovos-common-reading-pipeline-plugin),
 reading flash science fiction from [365tomorrows.com](https://365tomorrows.com/)
